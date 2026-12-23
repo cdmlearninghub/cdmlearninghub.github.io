@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Study Pack feedback – CDM Learning Hub</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Share your feedback on the CDM Learning Hub Self-Study Pack.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#f6f8f9;--surface:#fff;--fg:#14232b;--muted:#56666f;--line:#d9e1e5;--ink:#0f5466;--ink-soft:#e3f0f3;--err:#b3261e;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Source Sans 3","Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0e171b;--surface:#152228;--fg:#e4ecef;--muted:#9aabb3;--line:#273840;--ink:#6cc3d6;--ink-soft:#173540;--err:#f2b8b5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 var(--body)}
+header{border-bottom:1px solid var(--line);background:var(--surface)}
+header a{display:block;max-width:680px;margin:0 auto;padding:14px 20px;font:800 19px var(--display);color:var(--ink);text-decoration:none}
+main{max-width:680px;margin:0 auto;padding:28px 20px 60px}
+h1{font:800 clamp(26px,5vw,34px)/1.15 var(--display);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px}
+form{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+fieldset{border:0;margin:0 0 22px;padding:0}
+legend,label.q{display:block;font-weight:600;margin-bottom:8px}
+.hint{color:var(--muted);font-weight:400;font-size:15px}
+input[type=text],input[type=email],select,textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus,.scale label:focus-within{outline:2px solid var(--ink);outline-offset:1px}
+.scale{display:flex;gap:8px;flex-wrap:wrap}
+.scale label{flex:1 1 52px;text-align:center;border:1px solid var(--line);border-radius:8px;padding:10px 4px;cursor:pointer;background:var(--bg)}
+.scale input{position:absolute;opacity:0;width:1px;height:1px}
+.scale label:has(input:checked){background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.scale-ends{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin-top:4px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{margin-top:5px;width:18px;height:18px}
+button{font:600 17px var(--body);background:var(--ink);color:var(--surface);border:0;border-radius:8px;padding:13px 26px;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.err{color:var(--err);font-size:15px;margin-top:6px;display:none}
+.invalid .err{display:block}
+.trap{position:absolute;left:-9999px}
+#done{display:none;background:var(--ink-soft);border:1px solid var(--line);border-radius:12px;padding:22px}
+#done h2{font:800 24px var(--display);margin:0 0 6px}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header><a href="/">CDM Learning Hub</a></header>
+<main>
+<h1>Self-Study Pack feedback</h1>
+<p class="lead">Thank you for studying with us. This takes about 3 minutes, and your answers help us improve the pack for future students.</p>
+
+<form id="fb" novalidate>
+  <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <fieldset>
+    <label class="q" for="name">Your name</label>
+    <input type="text" id="name" name="Name" autocomplete="name" maxlength="100" required>
+    <div class="err">Please enter your name.</div>
+  </fieldset>
+
+  <fieldset>
+    <label class="q" for="email">Email <span class="hint">(the one you bought the pack with)</span></label>
+    <input type="email" id="email" name="Email" autocomplete="email" maxlength="120" required>
+    <div class="err">Please enter a valid email.</div>
+  </fieldset>
+
+  <fieldset data-scale>
+    <legend>Overall, how would you rate the Self-Study Pack?</legend>
+    <div class="scale">
+      <label><input type="radio" name="Overall rating" value="1" required>1</label>
+      <label><input type="radio" name="Overall rating" value="2">2</label>
+      <label><input type="radio" name="Overall rating" value="3">3</label>
+      <label><input type="radio" name="Overall rating" value="4">4</label>
+      <label><input type="radio" name="Overall rating" value="5">5</label>
+    </div>
+    <div class="scale-ends"><span>Poor</span><span>Excellent</span></div>
+    <div class="err">Please choose a rating.</div>
+  </fieldset>
+
+  <fieldset data-scale>
+    <legend>How clear were the weekly notes?</legend>
+    <div class="scale">
+      <label><input type="radio" name="Notes clarity" value="1" required>1</label>
+      <label><input type="radio" name="Notes clarity" value="2">2</label>
+      <label><input type="radio" name="Notes clarity" value="3">3</label>
+      <label><input type="radio" name="Notes clarity" value="4">4</label>
+      <label><input type="radio" name="Notes clarity" value="5">5</label>
+    </div>
+    <div class="scale-ends"><span>Hard to follow</span><span>Very clear</span></div>
+    <div class="err">Please choose a rating.</div>
+  </fieldset>
+
+  <fieldset>
+    <label class="q" for="useful">Which part helped you most?</label>
+    <select id="useful" name="Most useful part" required>
+      <option value="">Choose one</option>
+      <option>Weekly notes (Weeks 1–4)</option>
+      <option>Interview Q&amp;A e-book</option>
+      <option>Query Writing Kit</option>
+      <option>Practice Workbook (16 hidden errors)</option>
+      <option>Start Here study plan</option>
+    </select>
+    <div class="err">Please choose one.</div>
+  </fieldset>
+
+  <fieldset>
+    <label class="q" for="weeks">How far have you got?</label>
+    <select id="weeks" name="Progress" required>
+      <option value="">Choose one</option>
+      <option>Week 1</option><option>Week 2</option><option>Week 3</option><option>Week 4</option><option>Finished all 4 weeks</option>
+    </select>
+    <div class="err">Please choose one.</div>
+  </fieldset>
+
+  <fieldset>
+    <label class="q" for="missing">What was hard to understand, or missing? <span class="hint">(optional)</span></label>
+    <textarea id="missing" name="Hard or missing" maxlength="2000"></textarea>
+  </fieldset>
+
+  <fieldset>
+    <label class="q" for="improve">One thing we should improve <span class="hint">(optional)</span></label>
+    <textarea id="improve" name="Improve" maxlength="2000"></textarea>
+  </fieldset>
+
+  <fieldset>
+    <label class="q" for="rec">Would you recommend the Self-Study Pack to a friend?</label>
+    <select id="rec" name="Recommend" required>
+      <option value="">Choose one</option><option>Yes</option><option>Maybe</option><option>No</option>
+    </select>
+    <div class="err">Please choose one.</div>
+  </fieldset>
+
+  <fieldset>
+    <label class="q" for="quote">A sentence we may quote on our website or LinkedIn <span class="hint">(optional)</span></label>
+    <textarea id="quote" name="Testimonial" maxlength="600"></textarea>
+    <label class="check" style="margin-top:10px"><input type="checkbox" id="ok" name="May quote" value="Yes"> You may publish this sentence with my first name and country.</label>
+  </fieldset>
+
+  <button type="submit" id="send">Send feedback</button>
+  <div class="err" id="senderr" style="margin-top:10px">Sorry, that didn’t go through. Please try again, or email cdmlearninghub@gmail.com.</div>
+</form>
+
+<div id="done" role="status" tabindex="-1">
+  <h2>Thank you!</h2>
+  <p>Your feedback has been received. If you asked a question, we’ll reply by email.</p>
+  <p><a href="/">Back to CDM Learning Hub</a></p>
+</div>
+</main>
+<footer>CDM Learning Hub · cdmlearninghub@gmail.com · Your answers are used only to improve our courses.</footer>
+
+<script>
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzcQKWI3t1PR-HzLoHGgWd-EGU6TZ40UZBTfqCqYV_rXW9GrneDdhGm52l63Qa07zfM/exec';
+const form = document.getElementById('fb');
+function valid(fs){
+  const els = fs.querySelectorAll('[required]');
+  if (!els.length) return true;
+  if (els[0].type === 'radio') return !!fs.querySelector('input:checked');
+  const el = els[0];
+  if (el.type === 'email') return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+  return el.value.trim().length > (el.id === 'name' ? 1 : 0);
+}
+form.addEventListener('change', e => { const fs = e.target.closest('fieldset'); if (fs && fs.classList.contains('invalid') && valid(fs)) fs.classList.remove('invalid'); });
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  let first = null;
+  form.querySelectorAll('fieldset').forEach(fs => { const ok = valid(fs); fs.classList.toggle('invalid', !ok); if (!ok && !first) first = fs; });
+  if (first) { (first.querySelector('input,select,textarea')).focus(); return; }
+  const d = { _type: 'feedback', _page: 'Self-Study Pack feedback', Course: 'Self-Study Pack' };
+  new FormData(form).forEach((v, k) => { d[k] = v; });
+  if (!d['May quote']) d['May quote'] = 'No';
+  d._subject = 'Self-Study Pack feedback – ' + d.Name + ' (' + d['Overall rating'] + '/5)';
+  const btn = document.getElementById('send'); btn.disabled = true; btn.textContent = 'Sending…';
+  document.getElementById('senderr').style.display = 'none';
+  try {
+    await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) });
+    form.style.display = 'none';
+    const done = document.getElementById('done'); done.style.display = 'block'; done.focus();
+  } catch (err) {
+    btn.disabled = false; btn.textContent = 'Send feedback';
+    document.getElementById('senderr').style.display = 'block';
+  }
+});
+</script>
+<script data-goatcounter="https://cdmlearninghub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
